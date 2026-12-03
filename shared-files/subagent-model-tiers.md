@@ -26,6 +26,7 @@
 1. composer-2.5 / Composer 2.5
 2. gpt-6-luna-medium / GPT-6 Luna (effort=medium)
 3. claude-haiku-5-5-medium / Claude Haiku 5.5 (effort=medium)
+4. gemini-4-hydrogen-medium / Gemini 4 Hydrogen (effort=medium)
 
 ## middle
 
@@ -39,8 +40,9 @@
 Подходящие модели:
 
 1. composer-2.5 / Composer 2.5
-2. gpt-6.1-sol-medium / GPT-6.1 Sol (effort=medium)
+2. gpt-6.2-sol-medium / GPT-6.2 Sol (effort=medium)
 3. claude-sonnet-5-5-high / Claude Sonnet 5.5 (effort=high)
+4. gemini-4-hydrogen-high / Gemini 4 Hydrogen (effort=high)
 
 ## senior
 
@@ -55,8 +57,9 @@
 Подходящие модели:
 
 1. grok-4.7-high / Grok 4.7 (effort=high)
-2. gpt-6.1-sol-high / GPT-6.1 Sol (effort=high)
+2. gpt-6.2-sol-high / GPT-6.2 Sol (effort=high)
 3. claude-opus-5-5-high / Claude Opus 5.5 (effort=high)
+4. gemini-4-neon-high / Gemini 4 Neon (effort=high)
 
 ## critical
 
@@ -67,5 +70,6 @@
 Подходящие модели:
 
 1. grok-4.7-xhigh / Grok 4.7 (effort=xhigh)
-2. gpt-6-astra-xhigh / GPT-6 Astra (effort=xhigh)
-3. claude-fable-5-1-thinking-xhigh / Claude Fable 5.1 (thinking=true, effort=xhigh)
+2. gpt-6.2-astra-xhigh / GPT-6.2 Astra (effort=xhigh)
+3. claude-fable-5-2-thinking-xhigh / Claude Fable 5.2 (thinking=true, effort=xhigh)
+4. gemini-4-carbon-high / Gemini 4 Carbon (effort=high)

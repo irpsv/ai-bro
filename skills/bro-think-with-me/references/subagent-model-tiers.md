@@ -26,6 +26,7 @@
 1. composer-2.5 / Composer 2.5
 2. gpt-6-luna-medium / GPT-6 Luna (effort=medium)
 3. claude-haiku-5-5-medium / Claude Haiku 5.5 (effort=medium)
+4. gemini-4-hydrogen-medium / Gemini 4 Hydrogen (effort=medium)
 
 ## middle
 
@@ -39,5 +40,6 @@
 Подходящие модели:
 
 1. composer-2.5 / Composer 2.5
-2. gpt-6.1-sol-medium / GPT-6.1 Sol (effort=medium)
+2. gpt-6.2-sol-medium / GPT-6.2 Sol (effort=medium)
 3. claude-sonnet-5-5-high / Claude Sonnet 5.5 (effort=high)
+4. gemini-4-hydrogen-high / Gemini 4 Hydrogen (effort=high)
